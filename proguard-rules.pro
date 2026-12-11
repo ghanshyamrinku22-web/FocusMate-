@@ -1,0 +1,2 @@
+-keep class com.focusmate.app.data.local.** { *; }
+-dontwarn org.jetbrains.annotations.**

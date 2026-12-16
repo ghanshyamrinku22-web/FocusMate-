@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FocusMate</string>
+    <string name="accessibility_service_label">FocusMate Focus Blocker</string>
+    <string name="accessibility_service_description">Checks only the active app package name during a study session so FocusMate can pause distracting apps you selected. Never reads screen content, messages, or keystrokes.</string>
+</resources>
